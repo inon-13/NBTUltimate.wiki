@@ -1,0 +1,54 @@
+<h1>NBTUltimate Wiki</h1>
+<p>Welcome to the NBTUltimate datapack wiki!</p>
+
+<h2>Table of Contents</h2>
+<table>
+  <tr>
+    <th>Section</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><a href="#overview">Overview</a></td>
+    <td>Introduction to NBTUltimate</td>
+  </tr>
+  <tr>
+    <td><a href="#installation">Installation</a></td>
+    <td>How to install the datapack</td>
+  </tr>
+  <tr>
+    <td><a href="#features">Features</a></td>
+    <td>Overview of features</td>
+  </tr>
+  <tr>
+    <td><a href="#license">License</a></td>
+    <td>Licensing information</td>
+  </tr>
+</table>
+
+<h2 id="overview">Overview</h2>
+<h3>Description</h3>
+<p>NBTUltimate is a Minecraft datapack designed to enhance your gameplay with advanced NBT manipulation. This datapack allows players to create and manage custom items easily.</p>
+
+<h2 id="installation">Installation</h2>
+<p>To install the NBTUltimate datapack, follow these steps:</p>
+<ol>
+  <li>Download the datapack ZIP file from the <a href="https://github.com/yourusername/NBTUltimate/releases">releases page</a>.</li>
+  <li>Place the ZIP file in the <code>datapacks</code> folder of your Minecraft world.</li>
+  <li>Run the command <code>/reload</code> in-game to load the datapack.</li>
+</ol>
+
+<h2 id="features">Features</h2>
+<h3>NBT Tags</h3>
+<p>The NBT Tags used in the NBTUltimate datapack must be placed inside the <code>minecraft:custom_data</code> component. Within this, there is a special component called <code>PublicNBTUValues</code> where all the custom NBT values are stored.</p>
+<details>
+  <summary>More technical details</summary>
+  
+  <ul>
+    <li><strong>PublicNBTUValues:</strong> A subcomponent within <code>minecraft:custom_data</code> that holds all <strong>Public NBTU</strong>ltimate <strong>Values</strong></li>
+    <li>Custom functionalities can be created by adding specific NBT tags here, which are read by the datapack to trigger custom behaviors.</li>
+  </ul>
+
+</details>
+
+<h2 id="license">License</h2>
+<p>This project is licensed under the MIT License. More details at <a href="LICENSE">LICENSE file</a></p>
