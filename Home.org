@@ -16,11 +16,6 @@ Welcome to the NBTUltimate datapack wiki! This documentation provides all the in
 ** Description
 NBTUltimate is a Minecraft datapack designed to enhance your gameplay with advanced NBT manipulation. This datapack allows players to create and manage custom items easily.
 
-** Key Benefits
-- Easy NBT manipulation
-- Custom item creation
-- Enhanced gameplay experience
-
 * Installation
 To install the NBTUltimate datapack, follow these steps:
 1. Download the datapack ZIP file from the [[https://github.com/yourusername/NBTUltimate/releases][releases page]].
@@ -28,12 +23,16 @@ To install the NBTUltimate datapack, follow these steps:
 3. Run the command `/reload` in-game to load the datapack.
 
 * Features
-** Command List
-| Command                  | Description                               |
-|--------------------------|-------------------------------------------|
-| `/execute`              | Executes commands as another entity.     |
-| `/give`                 | Gives items to players.                   |
-| `/check_resource_pack`  | Checks for resource pack installation.    |
+** NBT Tags
+
+#+BEGIN_EXPORT markdown
+<details>
+  <summary>Click to expand</summary>
+  
+  This is the content that will be revealed when you click on the "Click to expand" link.
+  
+</details>
+#+END_EXPORT
 
 * License
 This project is licensed under the MIT License. See the [[LICENSE][LICENSE file]] for more details.
