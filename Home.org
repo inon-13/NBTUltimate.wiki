@@ -25,11 +25,11 @@ To install the NBTUltimate datapack, follow these steps:
 * Features
 ** NBT Tags
 
-#+BEGIN_EXPORT markdown
+#+BEGIN_EXPORT html
 <details>
   <summary>Click to expand</summary>
   
-  This is the content that will be revealed when you click on the "Click to expand" link.
+  This is the content that will be hidden until the user clicks to expand it.
   
 </details>
 #+END_EXPORT
