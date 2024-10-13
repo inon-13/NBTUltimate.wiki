@@ -4,7 +4,7 @@ Welcome to the NBTUltimate datapack wiki! This documentation provides all the in
 * Table of Contents
 | Section          | Description                                      |
 |------------------|--------------------------------------------------|
-| Overview         | Introduction to NBTUltimate                      |
+| [[#overview][Overview]]         | Introduction to NBTUltimate                      |
 | Installation     | How to install the datapack                      |
 | Features         | Overview of features                             |
 | Usage            | Instructions on using the datapack               |
