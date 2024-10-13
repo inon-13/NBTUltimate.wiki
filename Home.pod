@@ -27,7 +27,7 @@
 
 <h2 id="overview">Overview</h2>
 <h3>Description</h3>
-<p>NBTUltimate is a Minecraft datapack designed to enhance your gameplay with advanced NBT manipulation. This datapack allows players to create and manage custom items easily.</p>
+<p>NBTUltimate is a Minecraft datapack designed to enhance datapack creation with advanced NBT manipulation. This datapack was made with hope of imporving minecraft's datapack creation system.</p>
 
 <h2 id="installation">Installation</h2>
 <p>To install the NBTUltimate datapack, follow these steps:</p>
