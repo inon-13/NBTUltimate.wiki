@@ -28,39 +28,12 @@ To install the NBTUltimate datapack, follow these steps:
 3. Run the command `/reload` in-game to load the datapack.
 
 * Features
-** Custom Items
-- Create items with unique attributes using NBT tags.
-- Example command: `execute as @p run give @s minecraft:diamond_sword{CustomModelData:1234} 1`
-- Refer to the **Usage** section for more examples.
-
-** Resource Pack Detection
-- Detect if players have specific resource packs installed.
-- Example setup instructions:
-  1. Add the resource pack to your server or client.
-  2. Use the command `check_resource_pack` to verify.
-
-* Usage
-This section contains detailed instructions on how to use each feature of the NBTUltimate datapack.
-
 ** Command List
 | Command                  | Description                               |
 |--------------------------|-------------------------------------------|
 | `/execute`              | Executes commands as another entity.     |
 | `/give`                 | Gives items to players.                   |
 | `/check_resource_pack`  | Checks for resource pack installation.    |
-
-* Troubleshooting
-If you encounter any issues, refer to this section for common problems and their solutions.
-- **Problem**: Datapack not loading
-  - **Solution**: Ensure the datapack is placed correctly in the `datapacks` folder and run `/reload`.
-
-* Contributing
-We welcome contributions! If you would like to contribute to the NBTUltimate datapack, please follow the steps outlined in the CONTRIBUTING file. 
-
-** How to Contribute
-1. Fork the repository.
-2. Create a new branch for your feature or fix.
-3. Submit a pull request.
 
 * License
 This project is licensed under the MIT License. See the [[LICENSE][LICENSE file]] for more details.
