@@ -1,9 +1,4 @@
-#+TITLE: NBTUltimate Wiki
-#+AUTHOR: inon13 & Blue Apple
-#+DATE: <2024-10-11>
-#+OPTIONS: num:t
-#+STARTUP: overview
-
+* NBTUltimate Wiki
 Welcome to the NBTUltimate datapack wiki! This documentation provides all the information you need to effectively use and understand the features of the NBTUltimate datapack.
 
 * Table of Contents
