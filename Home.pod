@@ -1,4 +1,4 @@
-<h1>NBTUltimate Wiki</h1>
+ <h1>NBTUltimate Wiki</h1>
 <p>Welcome to the NBTUltimate datapack wiki!</p>
 
 <h2>Table of Contents</h2>
@@ -27,7 +27,7 @@
 
 <h2 id="overview">Overview</h2>
 <h3>Description</h3>
-<p>NBTUltimate is a Minecraft datapack designed to enhance datapack creation with advanced NBT manipulation. This datapack was made with hope of imporving minecraft's datapack creation system.</p>
+<p>NBTUltimate is a Minecraft datapack designed to enhance datapack creation with advanced NBT manipulation. This datapack was made with the hope of improving Minecraft's datapack creation system.</p>
 
 <h2 id="installation">Installation</h2>
 <p>To install the NBTUltimate datapack, follow these steps:</p>
@@ -38,17 +38,325 @@
 </ol>
 
 <h2 id="features">Features</h2>
+
 <h3>NBT Tags</h3>
 <p>The NBT Tags used in the NBTUltimate datapack must be placed inside the <code>minecraft:custom_data</code> component. Within this, there is a special component called <code>PublicNBTUValues</code> where all the custom NBT values are stored.</p>
-<details>
-  <summary>More technical details</summary>
-  
-  <ul>
-    <li><strong>PublicNBTUValues:</strong> A subcomponent within <code>minecraft:custom_data</code> that holds all <strong>Public NBTU</strong>ltimate <strong>Values</strong></li>
-    <li>Custom functionalities can be created by adding specific NBT tags here, which are read by the datapack to trigger custom behaviors.</li>
-  </ul>
 
-</details>
+<ul>
+  <li>
+    <details>
+      <summary>RunCommand System</summary>
+      <table>
+        <tr>
+          <th>Component</th>
+          <th>Description</th>
+          <th>Sub Components</th>
+        </tr>
+        <tr>
+          <td>RunCommand</td>
+          <td>Executes commands based on item data.</td>
+          <td>N/A</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary>Item NBT Tags</summary>
+      <table>
+        <tr>
+          <th>Component</th>
+          <th>Description</th>
+          <th>Sub Components</th>
+        </tr>
+        <tr>
+          <td>PublicNBTUValues</td>
+          <td>Stores all public NBT values for items.</td>
+          <td>N/A</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary>Block Uses</summary>
+      <table>
+        <tr>
+          <th>Component</th>
+          <th>Description</th>
+          <th>Sub Components</th>
+        </tr>
+        <tr>
+          <td>Block Uses</td>
+          <td>Defines how blocks can be interacted with.</td>
+          <td>N/A</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary>Marker NBT Tags</summary>
+      <table>
+        <tr>
+          <th>Component</th>
+          <th>Description</th>
+          <th>Sub Components</th>
+        </tr>
+        <tr>
+          <td>Marker</td>
+          <td>Tags used to mark specific entities or locations.</td>
+          <td>N/A</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+</ul>
+
+<h3>Predicates</h3>
+<ul>
+  <li>
+    <details>
+      <summary>Entity Data Predicates</summary>
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>Entity Data Predicates</td>
+          <td>Use this predicate to check specific data of an entity.</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary>is Predicates</summary>
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>is Predicates</td>
+          <td>This predicate checks if an entity matches a specific type or tag.</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary>Input Predicates</summary>
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>Input Predicates</td>
+          <td>Use this to check input conditions during gameplay.</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary>Random Chance Predicates</summary>
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>Random Chance Predicates</td>
+          <td>This predicate allows for actions to occur based on a defined random chance.</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+</ul>
+
+<h3>Item Modifiers</h3>
+<ul>
+  <li>
+    <details>
+      <summary>Item Modifier Example</summary>
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>Item Modifier Example</td>
+          <td>This example modifies item attributes based on conditions.</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+</ul>
+
+<h3>Loot Tables</h3>
+<ul>
+  <li>
+    <details>
+      <summary>Special</summary>
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>Special Loot 1</td>
+          <td>Description for Special Loot 1.</td>
+        </tr>
+        <tr>
+          <td>Special Loot 2</td>
+          <td>Description for Special Loot 2.</td>
+        </tr>
+        <!-- Add more special loot entries as needed -->
+      </table>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary>Useful</summary>
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>Useful Item 1</td>
+          <td>Description for Useful Item 1.</td>
+        </tr>
+        <tr>
+          <td>Useful Item 2</td>
+          <td>Description for Useful Item 2.</td>
+        </tr>
+        <!-- Add more useful loot entries as needed -->
+      </table>
+    </details>
+  </li>
+</ul>
+
+<h3>Tags</h3>
+<ul>
+  <li>
+    <details>
+      <summary>Entity Tags</summary>
+      <table>
+        <tr>
+          <th>Tag</th>
+          <th>Description</th>
+          <th>Selected Type</th>
+        </tr>
+        <tr>
+          <td>Example Entity Tag 1</td>
+          <td>Description of entity tag 1.</td>
+          <td>Type A</td>
+        </tr>
+        <tr>
+          <td>Example Entity Tag 2</td>
+          <td>Description of entity tag 2.</td>
+          <td>Type B</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary>Item Tags</summary>
+      <table>
+        <tr>
+          <th>Tag</th>
+          <th>Description</th>
+          <th>Selected Type</th>
+        </tr>
+        <tr>
+          <td>Example Item Tag 1</td>
+          <td>Description of item tag 1.</td>
+          <td>Type C</td>
+        </tr>
+        <tr>
+          <td>Example Item Tag 2</td>
+          <td>Description of item tag 2.</td>
+          <td>Type D</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary>Block Tags</summary>
+      <table>
+        <tr>
+          <th>Tag</th>
+          <th>Description</th>
+          <th>Selected Type</th>
+        </tr>
+        <tr>
+          <td>Example Block Tag 1</td>
+          <td>Description of block tag 1.</td>
+          <td>Type E</td>
+        </tr>
+        <tr>
+          <td>Example Block Tag 2</td>
+          <td>Description of block tag 2.</td>
+          <td>Type F</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+</ul>
+
+<h3>Utilities</h3>
+<ul>
+  <li>
+    <details>
+      <summary>Utility Functionality 1</summary>
+      <table>
+        <tr>
+          <th>Function</th>
+          <th>Description</th>
+          <th>Command</th>
+        </tr>
+        <tr>
+          <td>Utility 1</td>
+          <td>Description of Utility 1.</td>
+          <td>Command for Utility 1</td>
+        </tr>
+        <tr>
+          <td>Utility 2</td>
+          <td>Description of Utility 2.</td>
+          <td>Command for Utility 2</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary>Utility Functionality 2</summary>
+      <table>
+        <tr>
+          <th>Function</th>
+          <th>Description</th>
+          <th>Command</th>
+        </tr>
+        <tr>
+          <td>Utility 3</td>
+          <td>Description of Utility 3.</td>
+          <td>Command for Utility 3</td>
+        </tr>
+        <tr>
+          <td>Utility 4</td>
+          <td>Description of Utility 4.</td>
+          <td>Command for Utility 4</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+</ul>
 
 <h2 id="license">License</h2>
 <p>This project is licensed under the MIT License. More details at <a href="LICENSE">LICENSE file</a></p>
