@@ -174,6 +174,182 @@
         </tr>
       </table>
     </details>
+  </li> <h1>NBTUltimate Wiki</h1>
+<p>Welcome to the NBTUltimate datapack wiki!</p>
+
+<h2>Table of Contents</h2>
+<table>
+  <tr>
+    <th>Section</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><a href="#overview">Overview</a></td>
+    <td>Introduction to NBTUltimate</td>
+  </tr>
+  <tr>
+    <td><a href="#installation">Installation</a></td>
+    <td>How to install the datapack</td>
+  </tr>
+  <tr>
+    <td><a href="#features">Features</a></td>
+    <td>Overview of features</td>
+  </tr>
+  <tr>
+    <td><a href="#license">License</a></td>
+    <td>Licensing information</td>
+  </tr>
+</table>
+
+<h2 id="overview">Overview</h2>
+<h3>Description</h3>
+<p>NBTUltimate is a Minecraft datapack designed to enhance datapack creation with advanced NBT manipulation. This datapack was made with the hope of improving Minecraft's datapack creation system.</p>
+
+<h2 id="installation">Installation</h2>
+<p>To install the NBTUltimate datapack, follow these steps:</p>
+<ol>
+  <li>Download the datapack ZIP file from the <a href="https://github.com/yourusername/NBTUltimate/releases">releases page</a>.</li>
+  <li>Place the ZIP file in the <code>datapacks</code> folder of your Minecraft world.</li>
+  <li>Run the command <code>/reload</code> in-game to load the datapack.</li>
+</ol>
+
+<h2 id="features">Features</h2>
+
+<h3>NBT Tags</h3>
+<p>The NBT Tags used in the NBTUltimate datapack must be placed inside the <code>minecraft:custom_data</code> component. Within this, there is a special component called <code>PublicNBTUValues</code> where all the custom NBT values are stored.</p>
+
+<ul>
+  <li>
+    <details>
+      <summary>RunCommand System</summary>
+      <table>
+        <tr>
+          <th>Component</th>
+          <th>Description</th>
+          <th>Sub Components</th>
+        </tr>
+        <tr>
+          <td>RunCommand</td>
+          <td>Executes commands based on item data.</td>
+          <td>N/A</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary>Item NBT Tags</summary>
+      <table>
+        <tr>
+          <th>Component</th>
+          <th>Description</th>
+          <th>Sub Components</th>
+        </tr>
+        <tr>
+          <td>PublicNBTUValues</td>
+          <td>Stores all public NBT values for items.</td>
+          <td>N/A</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary>Block Uses</summary>
+      <table>
+        <tr>
+          <th>Component</th>
+          <th>Description</th>
+          <th>Sub Components</th>
+        </tr>
+        <tr>
+          <td>Block Uses</td>
+          <td>Defines how blocks can be interacted with.</td>
+          <td>N/A</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary>Marker NBT Tags</summary>
+      <table>
+        <tr>
+          <th>Component</th>
+          <th>Description</th>
+          <th>Sub Components</th>
+        </tr>
+        <tr>
+          <td>Marker</td>
+          <td>Tags used to mark specific entities or locations.</td>
+          <td>N/A</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+</ul>
+
+<h3>Predicates</h3>
+<ul>
+  <li>
+    <details>
+      <summary>Entity Data Predicates</summary>
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>Entity Data Predicates</td>
+          <td>Use this predicate to check specific data of an entity.</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary>is Predicates</summary>
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>is Predicates</td>
+          <td>This predicate checks if an entity matches a specific type or tag.</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary>Input Predicates</summary>
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>Input Predicates</td>
+          <td>Use this to check input conditions during gameplay.</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary>Random Chance Predicates</summary>
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>Random Chance Predicates</td>
+          <td>This predicate allows for actions to occur based on a defined random chance.</td>
+        </tr>
+      </table>
+    </details>
   </li>
 </ul>
 
@@ -181,15 +357,85 @@
 <ul>
   <li>
     <details>
-      <summary>Item Modifier Example</summary>
+      <summary>Random</summary>
+
+      <ul>
+        <li>
+          <details>
+            <summary>Enchant</summary>
+            <table>
+              <tr>
+                <th>Name</th>
+                <th>Description</th>
+              </tr>
+              <tr>
+                <td>Random Enchantment</td>
+                <td>Applies a random enchantment to the item.</td>
+              </tr>
+            </table>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary>Potion</summary>
+            <table>
+              <tr>
+                <th>Name</th>
+                <th>Description</th>
+              </tr>
+              <tr>
+                <td>Random Potion Effect</td>
+                <td>Adds a random potion effect to the item.</td>
+              </tr>
+            </table>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary>Count</summary>
+            <table>
+              <tr>
+                <th>Name</th>
+                <th>Description</th>
+              </tr>
+              <tr>
+                <td>Random Item Count</td>
+                <td>Generates a random count for the item stack.</td>
+              </tr>
+            </table>
+          </details>
+        </li>
+      </ul>
+    </details>
+  </li>
+
+  <li>
+    <details>
+      <summary>Additions</summary>
       <table>
         <tr>
           <th>Name</th>
           <th>Description</th>
         </tr>
         <tr>
-          <td>Item Modifier Example</td>
-          <td>This example modifies item attributes based on conditions.</td>
+          <td>Item Attribute Addition</td>
+          <td>Adds specific attributes to the item, such as attack speed or damage.</td>
+        </tr>
+      </table>
+    </details>
+  </li>
+
+  <li>
+    <details>
+      <summary>Unusable</summary>
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>Unusable Item Modifier</td>
+          <td>Makes the item unusable or disables specific functionalities.</td>
         </tr>
       </table>
     </details>
@@ -360,3 +606,5 @@
 
 <h2 id="license">License</h2>
 <p>This project is licensed under the MIT License. More details at <a href="LICENSE">LICENSE file</a></p>
+</ul>
+
