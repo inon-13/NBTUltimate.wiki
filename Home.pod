@@ -192,7 +192,7 @@
           <td>If the player is able to build instantly (without plugins only option will be creative mode)</td>
         </tr><tr>
           <td>May build</td>
-          <td>If the player is able to build (without plugins only options are spectator and and adventure mode)</td>
+          <td>If the player is able to build (without plugins only options are survival and creative mode)</td>
         </tr><tr>
           <td>May fly</td>
           <td>If the player is able to fly (without plugins only options are creative and spectator mode)</td>
