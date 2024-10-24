@@ -45,7 +45,7 @@
 <ul>
   <li>
     <details>
-      <summary>RunCommand System</summary>
+      <summary>Block Uses</summary>
       <table>
         <tbody><tr>
           <th>Component</th>
@@ -53,14 +53,17 @@
           <th>Sub Components</th>
         </tr>
         <tr>
-          <td>RunCommand</td>
-          <td>Executes commands based on item data.</td>
-          <td>N/A</td>
+          <td>Unusable</td>
+          <td>Make throwable items unthrowable (might add other things in the future)</td>
+          <td>true\false(1b\0b)</td>
         </tr>
-      </tbody></table>
+      <tr>
+          <td>Undropable</td>
+          <td>Makes any item undropable</td>
+          <td>true\false(1b\0b)</td>
+        </tr></tbody></table>
     </details>
-  </li>
-  <li>
+  </li><li>
     <details>
       <summary>Item NBT Tags</summary>
       <table>
@@ -70,31 +73,37 @@
           <th>Sub Components</th>
         </tr>
         <tr>
-          <td>PublicNBTUValues</td>
-          <td>Stores all public NBT values for items.</td>
-          <td>N/A</td>
+          <td>RightClick (RunCommand sub component)</td>
+          <td>Detects right click using consumable technique</td>
+          <td>ConsumeOnUse: true\false(0b\1b),ConsumeOnCreative: true\false(0b\1b),hand:("mainhand"\"offhand"\"any"| defaults to any)</td>
         </tr>
-      </tbody></table>
+      <tr>
+          <td>attack (RunCommand sub component)</td>
+          <td>Detects when a player attacks an entity or a player</td>
+          <td>ConsumeOnUse: true\false(0b\1b),ConsumeOnCreative: true\false(0b\1b),hand:("mainhand"\"offhand"\"any"| defaults to any)</td>
+        </tr><tr>
+          <td>riding (RunCommand sub component)</td>
+          <td>Detects when a player starts to ride an entity</td>
+          <td>ConsumeOnUse: true\false(0b\1b),ConsumeOnCreative: true\false(0b\1b),hand:("mainhand"\"offhand"\"any"| defaults to any),dismount:true/false(0b/1b), entity:"*entity_type*"(checks if rides a specific entity)</td>
+        </tr><tr>
+          <td>UsedBlock (RunCommand sub component)</td>
+          <td>Detects when a player uses a block (pushes a button, opens a chest or a door. Etc.)</td>
+          <td>ConsumeOnUse: true\false(0b\1b),ConsumeOnCreative: true\false(0b\1b),hand:("mainhand"\"offhand"\"any"| defaults to any), Block(Coming Soon)</td>
+        </tr><tr>
+          <td>tick (RunCommand sub component)</td>
+          <td>Detects when a player holds the item</td>
+          <td>ConsumeOnUse: true\false(0b\1b),ConsumeOnCreative: true\false(0b\1b),hand:("mainhand"\"offhand"\"any"| defaults to any)</td>
+        </tr><tr>
+          <td>tickOnItemEntity (RunCommand sub component)</td>
+          <td>Runs a function on the item's item entity(snowball, dropped item, thrown potion, shot arrow. Etc.)</td>
+          <td>ConsumeOnUse: true\false(0b\1b),ConsumeOnCreative: true\false(0b\1b),hand:("mainhand"\"offhand"\"any"| defaults to any), RunOnce:true\false(1b\0b),RunOnGround:true\false(1b\0b)</td>
+        </tr><tr>
+          <td>tickOnShotEntity (RunCommand sub component)</td>
+          <td>Runs a function on the item's shot item entity for example if the item is a bow then on the arrow it shot (only allowed entities are arrows for now)</td>
+          <td>ConsumeOnUse: true\false(0b\1b),ConsumeOnCreative: true\false(0b\1b),hand:("mainhand"\"offhand"\"any"| defaults to any), RunOnce:true\false(1b\0b),RunOnGround:true\false(1b\0b)</td>
+        </tr></tbody></table>
     </details>
-  </li>
-  <li>
-    <details>
-      <summary>Block Uses</summary>
-      <table>
-        <tbody><tr>
-          <th>Component</th>
-          <th>Description</th>
-          <th>Sub Components</th>
-        </tr>
-        <tr>
-          <td>Block Uses</td>
-          <td>Defines how blocks can be interacted with.</td>
-          <td>N/A</td>
-        </tr>
-      </tbody></table>
-    </details>
-  </li>
-  <li>
+  </li><li>
     <details>
       <summary>Marker NBT Tags</summary>
       <table>
@@ -110,7 +119,31 @@
         </tr>
       </tbody></table>
     </details>
+  </li><li>
+    <details>
+      <summary>RunCommand System</summary>
+      <table>
+        <tbody><tr>
+          <th>Component</th>
+          <th>Description</th>
+          <th>Sub Components</th>
+        </tr>
+        <tr>
+          <td>*Action* Example: `RunCommand:{RightClick:{}}`</td>
+          <td>The input it needs to run the command</td>
+          <td>Might have custom sub components</td>
+        </tr>
+        <tr>
+          <td>Functions list{Functions:[]} (Sub component for main actions)</td>
+          <td>The commands the RunCommand runs</td>
+          <td>For each command put: `{Command:""}` inside the list with the command init</td>
+        </tr>
+      </tbody></table>
+    </details>
   </li>
+  
+  
+  
 </ul>
 
 <h3>Predicates</h3>
