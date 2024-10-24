@@ -113,11 +113,19 @@
           <th>Sub Components</th>
         </tr>
         <tr>
-          <td>Marker</td>
-          <td>Tags used to mark specific entities or locations.</td>
-          <td>N/A</td>
+          <td>tick (RunCommand sub component)</td>
+          <td>Runs every tick</td>
+          <td>N\A</td>
         </tr>
-      </tbody></table>
+      <tr>
+          <td>RightClick (RunCommand sub component &amp; only works with interaction in the exact same position)</td>
+          <td>Runs a command on a player that ibteracted with the interaction entity</td>
+          <td>AutoReset:true\false(1b\0b)</td>
+        </tr><tr>
+          <td>attack (RunCommand sub component &amp; only works with interaction in the exact same position)</td>
+          <td>Runs a command on a player that attack the interaction entity</td>
+          <td>AutoReset:true\false(1b\0b)</td>
+        </tr></tbody></table>
     </details>
   </li><li>
     <details>
@@ -157,10 +165,38 @@
           <th>Description</th>
         </tr>
         <tr>
-          <td>Entity Data Predicates</td>
-          <td>Use this predicate to check specific data of an entity.</td>
+          <td>Can see sky</td>
+          <td>If the entity is not under a block or is under a block that is see through</td>
         </tr>
-      </tbody></table>
+<tr>
+          <td>Can summon warden</td>
+          <td>If the entity has activated a sculk shrieker at least 4 times</td>
+        </tr>
+      <tr>
+          <td>Has AI</td>
+          <td>If the entity has AI</td>
+        </tr><tr>
+          <td>Has Gravity</td>
+          <td>If the entity has Gravity</td>
+        </tr><tr>
+          <td>Has no hunger</td>
+          <td>If the player's hunger bar is on the lowest possible</td>
+        </tr><tr>
+          <td>Invulnerable</td>
+          <td>If the entity is invulnerable</td>
+        </tr><tr>
+          <td>Is a kill potion</td>
+          <td>If the entity is a potion glitch that kills creative players. useful for protection</td>
+        </tr><tr>
+          <td>May build instantly</td>
+          <td>If the player is able to build instantly (without plugins only option will be creative mode)</td>
+        </tr><tr>
+          <td>May build</td>
+          <td>If the player is able to build (without plugins only options are spectator and and adventure mode)</td>
+        </tr><tr>
+          <td>May fly</td>
+          <td>If the player is able to fly (without plugins only options are creative and spectator mode)</td>
+        </tr></tbody></table>
     </details>
   </li>
   <li>
@@ -194,18 +230,26 @@
     </details>
   </li>
   <li>
+    
     <details>
       <summary>Random Chance Predicates</summary>
+    <p>This predicate works by setting the score(nbtu.random_score) for an entity and using the predicate on the same entity to do a random chance of (*score*/*predicate*). Example: `Set the score of @s to 2. if predicate nbtultimate:random_chance/out_of_10 (and it will run a random chance of 2 out of 10)`</p>
       <table>
         <tbody><tr>
           <th>Name</th>
           <th>Description</th>
         </tr>
         <tr>
-          <td>Random Chance Predicates</td>
-          <td>This predicate allows for actions to occur based on a defined random chance.</td>
+          <td>Out of 10</td>
+          <td>Sets the chance to be the score out of 10</td>
         </tr>
-      </tbody></table>
+      <tr>
+          <td>Out of 100</td>
+          <td>Sets the chance to be the score out of 100</td>
+        </tr><tr>
+          <td>Out of 1000</td>
+          <td>Sets the chance to be the score out of 1000</td>
+        </tr></tbody></table>
     </details>
   </li>
 </ul>
