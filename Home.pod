@@ -312,6 +312,22 @@
 
   <li>
     <details>
+      <summary>Count</summary>
+      <table>
+        <tbody><tr>
+          <th>Name</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>Add</td>
+          <td>Add 1 to the item's count</td>
+        </tr>
+      </tbody></table>
+    </details>
+  </li>
+
+<li>
+    <details>
       <summary>Additions</summary>
       <table>
         <tbody><tr>
