@@ -40,7 +40,7 @@
 <h2 id="features">Features</h2>
 
 <h3>NBT Tags</h3>
-<p>The NBT Tags used in the NBTUltimate datapack must be placed inside the <code>minecraft:custom_data</code> component. Within this, there is a special component called <code>PublicNBTUValues</code> where all the custom NBT values are stored.</p>
+<p>The NBT Tags used in the NBTUltimate datapack must be placed inside the <code>minecraft:custom_data</code> component if it is an item or <code>data:{}</code> if it is a marker.. Within this, there is a special component called <code>PublicNBTUValues</code> where all the custom NBT values are stored.</p>
 
 <ul>
   <li>
