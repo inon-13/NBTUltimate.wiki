@@ -3,7 +3,7 @@
 
 <h2>Table of Contents</h2>
 <table>
-  <tr>
+  <tbody><tr>
     <th>Section</th>
     <th>Description</th>
   </tr>
@@ -23,7 +23,7 @@
     <td><a href="#license">License</a></td>
     <td>Licensing information</td>
   </tr>
-</table>
+</tbody></table>
 
 <h2 id="overview">Overview</h2>
 <h3>Description</h3>
@@ -32,7 +32,7 @@
 <h2 id="installation">Installation</h2>
 <p>To install the NBTUltimate datapack, follow these steps:</p>
 <ol>
-  <li>Download the datapack ZIP file from the <a href="https://github.com/yourusername/NBTUltimate/releases">releases page</a>.</li>
+  <li>Download the datapack ZIP file from the <a href="https://github.com/inon-13/NBTUltimate/releases">releases page</a>.</li>
   <li>Place the ZIP file in the <code>datapacks</code> folder of your Minecraft world.</li>
   <li>Run the command <code>/reload</code> in-game to load the datapack.</li>
 </ol>
@@ -47,7 +47,7 @@
     <details>
       <summary>RunCommand System</summary>
       <table>
-        <tr>
+        <tbody><tr>
           <th>Component</th>
           <th>Description</th>
           <th>Sub Components</th>
@@ -57,14 +57,14 @@
           <td>Executes commands based on item data.</td>
           <td>N/A</td>
         </tr>
-      </table>
+      </tbody></table>
     </details>
   </li>
   <li>
     <details>
       <summary>Item NBT Tags</summary>
       <table>
-        <tr>
+        <tbody><tr>
           <th>Component</th>
           <th>Description</th>
           <th>Sub Components</th>
@@ -74,14 +74,14 @@
           <td>Stores all public NBT values for items.</td>
           <td>N/A</td>
         </tr>
-      </table>
+      </tbody></table>
     </details>
   </li>
   <li>
     <details>
       <summary>Block Uses</summary>
       <table>
-        <tr>
+        <tbody><tr>
           <th>Component</th>
           <th>Description</th>
           <th>Sub Components</th>
@@ -91,14 +91,14 @@
           <td>Defines how blocks can be interacted with.</td>
           <td>N/A</td>
         </tr>
-      </table>
+      </tbody></table>
     </details>
   </li>
   <li>
     <details>
       <summary>Marker NBT Tags</summary>
       <table>
-        <tr>
+        <tbody><tr>
           <th>Component</th>
           <th>Description</th>
           <th>Sub Components</th>
@@ -108,7 +108,7 @@
           <td>Tags used to mark specific entities or locations.</td>
           <td>N/A</td>
         </tr>
-      </table>
+      </tbody></table>
     </details>
   </li>
 </ul>
@@ -119,7 +119,7 @@
     <details>
       <summary>Entity Data Predicates</summary>
       <table>
-        <tr>
+        <tbody><tr>
           <th>Name</th>
           <th>Description</th>
         </tr>
@@ -127,14 +127,14 @@
           <td>Entity Data Predicates</td>
           <td>Use this predicate to check specific data of an entity.</td>
         </tr>
-      </table>
+      </tbody></table>
     </details>
   </li>
   <li>
     <details>
       <summary>is Predicates</summary>
       <table>
-        <tr>
+        <tbody><tr>
           <th>Name</th>
           <th>Description</th>
         </tr>
@@ -142,14 +142,14 @@
           <td>is Predicates</td>
           <td>This predicate checks if an entity matches a specific type or tag.</td>
         </tr>
-      </table>
+      </tbody></table>
     </details>
   </li>
   <li>
     <details>
       <summary>Input Predicates</summary>
       <table>
-        <tr>
+        <tbody><tr>
           <th>Name</th>
           <th>Description</th>
         </tr>
@@ -157,14 +157,14 @@
           <td>Input Predicates</td>
           <td>Use this to check input conditions during gameplay.</td>
         </tr>
-      </table>
+      </tbody></table>
     </details>
   </li>
   <li>
     <details>
       <summary>Random Chance Predicates</summary>
       <table>
-        <tr>
+        <tbody><tr>
           <th>Name</th>
           <th>Description</th>
         </tr>
@@ -172,7 +172,7 @@
           <td>Random Chance Predicates</td>
           <td>This predicate allows for actions to occur based on a defined random chance.</td>
         </tr>
-      </table>
+      </tbody></table>
     </details>
   </li>
 </ul>
@@ -188,7 +188,7 @@
           <details>
             <summary>Enchant</summary>
             <table>
-              <tr>
+              <tbody><tr>
                 <th>Name</th>
                 <th>Description</th>
               </tr>
@@ -196,14 +196,14 @@
                 <td>Random Enchantment</td>
                 <td>Applies a random enchantment to the item.</td>
               </tr>
-            </table>
+            </tbody></table>
           </details>
         </li>
         <li>
           <details>
             <summary>Potion</summary>
             <table>
-              <tr>
+              <tbody><tr>
                 <th>Name</th>
                 <th>Description</th>
               </tr>
@@ -211,14 +211,14 @@
                 <td>Random Potion Effect</td>
                 <td>Adds a random potion effect to the item.</td>
               </tr>
-            </table>
+            </tbody></table>
           </details>
         </li>
         <li>
           <details>
             <summary>Count</summary>
             <table>
-              <tr>
+              <tbody><tr>
                 <th>Name</th>
                 <th>Description</th>
               </tr>
@@ -226,7 +226,7 @@
                 <td>Random Item Count</td>
                 <td>Generates a random count for the item stack.</td>
               </tr>
-            </table>
+            </tbody></table>
           </details>
         </li>
       </ul>
@@ -237,7 +237,7 @@
     <details>
       <summary>Additions</summary>
       <table>
-        <tr>
+        <tbody><tr>
           <th>Name</th>
           <th>Description</th>
         </tr>
@@ -245,7 +245,7 @@
           <td>Item Attribute Addition</td>
           <td>Adds specific attributes to the item, such as attack speed or damage.</td>
         </tr>
-      </table>
+      </tbody></table>
     </details>
   </li>
 
@@ -253,7 +253,7 @@
     <details>
       <summary>Unusable</summary>
       <table>
-        <tr>
+        <tbody><tr>
           <th>Name</th>
           <th>Description</th>
         </tr>
@@ -261,7 +261,7 @@
           <td>Unusable Item Modifier</td>
           <td>Makes the item unusable or disables specific functionalities.</td>
         </tr>
-      </table>
+      </tbody></table>
     </details>
   </li>
 </ul>
@@ -272,7 +272,7 @@
     <details>
       <summary>Special</summary>
       <table>
-        <tr>
+        <tbody><tr>
           <th>Name</th>
           <th>Description</th>
         </tr>
@@ -285,14 +285,14 @@
           <td>Description for Special Loot 2.</td>
         </tr>
         <!-- Add more special loot entries as needed -->
-      </table>
+      </tbody></table>
     </details>
   </li>
   <li>
     <details>
       <summary>Useful</summary>
       <table>
-        <tr>
+        <tbody><tr>
           <th>Name</th>
           <th>Description</th>
         </tr>
@@ -304,8 +304,7 @@
           <td>Useful Item 2</td>
           <td>Description for Useful Item 2.</td>
         </tr>
-        <!-- Add more useful loot entries as needed -->
-      </table>
+      </tbody></table>
     </details>
   </li>
 </ul>
@@ -316,7 +315,7 @@
     <details>
       <summary>Entity Tags</summary>
       <table>
-        <tr>
+        <tbody><tr>
           <th>Tag</th>
           <th>Description</th>
           <th>Selected Type</th>
@@ -331,14 +330,14 @@
           <td>Description of entity tag 2.</td>
           <td>Type B</td>
         </tr>
-      </table>
+      </tbody></table>
     </details>
   </li>
   <li>
     <details>
       <summary>Item Tags</summary>
       <table>
-        <tr>
+        <tbody><tr>
           <th>Tag</th>
           <th>Description</th>
           <th>Selected Type</th>
@@ -353,14 +352,14 @@
           <td>Description of item tag 2.</td>
           <td>Type D</td>
         </tr>
-      </table>
+      </tbody></table>
     </details>
   </li>
   <li>
     <details>
       <summary>Block Tags</summary>
       <table>
-        <tr>
+        <tbody><tr>
           <th>Tag</th>
           <th>Description</th>
           <th>Selected Type</th>
@@ -375,7 +374,7 @@
           <td>Description of block tag 2.</td>
           <td>Type F</td>
         </tr>
-      </table>
+      </tbody></table>
     </details>
   </li>
 </ul>
@@ -384,9 +383,9 @@
 <ul>
   <li>
     <details>
-      <summary>Utility Functionality 1</summary>
+      <summary>Command Activation</summary>
       <table>
-        <tr>
+        <tbody><tr>
           <th>Function</th>
           <th>Description</th>
           <th>Command</th>
@@ -401,14 +400,14 @@
           <td>Description of Utility 2.</td>
           <td>Command for Utility 2</td>
         </tr>
-      </table>
+      </tbody></table>
     </details>
   </li>
   <li>
     <details>
-      <summary>Utility Functionality 2</summary>
+      <summary>Entity Rotation</summary>
       <table>
-        <tr>
+        <tbody><tr>
           <th>Function</th>
           <th>Description</th>
           <th>Command</th>
@@ -423,12 +422,54 @@
           <td>Description of Utility 4.</td>
           <td>Command for Utility 4</td>
         </tr>
-      </table>
+      </tbody></table>
+    </details>
+  </li>
+    <li>
+    <details>
+      <summary>useful</summary>
+      <table>
+        <tbody><tr>
+          <th>Function</th>
+          <th>Description</th>
+          <th>Command</th>
+        </tr>
+        <tr>
+          <td>Utility 3</td>
+          <td>Description of Utility 3.</td>
+          <td>Command for Utility 3</td>
+        </tr>
+        <tr>
+          <td>Utility 4</td>
+          <td>Description of Utility 4.</td>
+          <td>Command for Utility 4</td>
+        </tr>
+      </tbody></table>
+    </details>
+  </li>
+    <li>
+    <details>
+      <summary>Generators</summary>
+      <table>
+        <tbody><tr>
+          <th>Function</th>
+          <th>Description</th>
+          <th>Command</th>
+        </tr>
+        <tr>
+          <td>Utility 3</td>
+          <td>Description of Utility 3.</td>
+          <td>Command for Utility 3</td>
+        </tr>
+        <tr>
+          <td>Utility 4</td>
+          <td>Description of Utility 4.</td>
+          <td>Command for Utility 4</td>
+        </tr>
+      </tbody></table>
     </details>
   </li>
 </ul>
 
 <h2 id="license">License</h2>
 <p>This project is licensed under the MIT License. More details at <a href="LICENSE">LICENSE file</a></p>
-</ul>
-
