@@ -804,7 +804,7 @@
 <h3>Utilities</h3>
 <ul>
   <li>
-    <details open="">
+    <details>
       <summary>Command Activation</summary>
       <table>
         <tbody><tr>
@@ -815,46 +815,45 @@
         <tr>
           <td>Command</td>
           <td>Runs command</td>
-          <td>function nbtultimate:utilities/command_activate/command {Command:"*Command*"}</td>
+          <td>function nbtultimate:utilities/command_activate/command{Command:"*Command*"}</td>
         </tr>
         
       <tr>
           <td>Command at selected entity</td>
           <td>Runs command at the selected entity</td>
-          <td>function nbtultimate:utilities/command_activate/command_at_selected_entity {Command:"*Command*"}</td>
+          <td>function nbtultimate:utilities/command_activate/command_at_selected_entity{Command:"*Command*"}</td>
         </tr><tr>
           <td>function</td>
           <td>Runs a function</td>
-          <td>function nbtultimate:utilities/command_activate/function {Function:"*function*"}</td>
+          <td>function nbtultimate:utilities/command_activate/function{Function:"*function*"}</td>
         </tr><tr>
           <td>Give</td>
           <td>Gives an item</td>
-          <td>function nbtultimate:utilities/command_activate/function {Give:"*give*"}</td>
+          <td>function nbtultimate:utilities/command_activate/give{Give:"*give*"}</td>
+        </tr><tr>
+          <td>Give from data</td>
+          <td>Uses an item entity's data to give an item (data without components doesnt work!)</td>
+          <td>function nbtultimate:utilities/command_activate/give_from_data {id:"*id*",count:*count*,components:*components*}</td>
+        </tr><tr>
+          <td>Loot</td>
+          <td>Gives or summons a loot through macro</td>
+          <td>function nbtultimate:utilities/command_activate/loot {Type:*Type*,Target:*Target*,Channel:*Channel*,Id*LootId*}</td>
+        </tr><tr>
+          <td>Particle</td>
+          <td>Summons particles through macro</td>
+          <td>function nbtultimate:utilities/command_activate/particle {id:*ParticleId*,Position:*Position*,Delta:*Delta*,Speed:*Speed*,Count:*Count*,Type:*Type*,Target:*Target*}</td>
+        </tr><tr>
+          <td>Playsound</td>
+          <td>Plays a sound through macro</td>
+          <td>function nbtultimate:utilities/command_activate/playsound {id:*SoundId*,Channel:"*Channel*",Target:"*Target*",Position:*Position*,Volume:*Volume*,Pitch:*Pitch*}</td>
+        </tr><tr>
+          <td>Summon</td>
+          <td>Summons an entity through macro</td>
+          <td>function nbtultimate:utilities/command_activate/summon{id:*Entity*,Position:*Position*,Data:*Data*}</td>
         </tr></tbody></table>
     </details>
   </li>
-  <li>
-    <details>
-      <summary>Entity Rotation</summary>
-      <table>
-        <tbody><tr>
-          <th>Function</th>
-          <th>Description</th>
-          <th>Command</th>
-        </tr>
-        <tr>
-          <td>Utility 3</td>
-          <td>Description of Utility 3.</td>
-          <td>Command for Utility 3</td>
-        </tr>
-        <tr>
-          <td>Utility 4</td>
-          <td>Description of Utility 4.</td>
-          <td>Command for Utility 4</td>
-        </tr>
-      </tbody></table>
-    </details>
-  </li>
+  
     <li>
     <details>
       <summary>useful</summary>
@@ -865,16 +864,76 @@
           <th>Command</th>
         </tr>
         <tr>
-          <td>Utility 3</td>
-          <td>Description of Utility 3.</td>
-          <td>Command for Utility 3</td>
+          <td>Clean Chat</td>
+          <td>Uses tellraw to clean the chat</td>
+          <td>/function nbtultimate:utilities/useful/clean_chat</td>
         </tr>
-        <tr>
-          <td>Utility 4</td>
-          <td>Description of Utility 4.</td>
-          <td>Command for Utility 4</td>
-        </tr>
-      </tbody></table>
+        
+      <tr>
+          <td>Drop Item</td>
+          <td>Drop's an item from the selected entity's inventory</td>
+          <td>/function nbtultimate:utilities/useful/drop_item{Slot:"*Slot*"}</td>
+        </tr><tr>
+          <td>Dye randomly</td>
+          <td>wDye's an item randomly from an entity's inventory</td>
+          <td>/function nbtultimate:utilities/useful/dye_randomly{Slot:"*Slot*"}</td>
+        </tr><tr>
+          <td>Fake Despawn</td>
+          <td>Removes an entity without any particle/sound</td>
+          <td>/function nbtultimate:utilities/useful/fake_despawn</td>
+        </tr><tr>
+          <td>Force Pickup</td>
+          <td>Forces an item entity to be auto picked up by the thrower</td>
+          <td>/function nbtultimate:utilities/useful/fake_despawn</td>
+        </tr><tr>
+          <td>Get Name</td>
+          <td>Get's a player's name and saves it in a data</td>
+          <td>/function nbtultimate:utilities/useful/get_name{SaveIn:"*The place it will save the name in (Example:'entity @s data.NAME' or 'storage @s minecraft:Names Player.Name')*"}</td>
+        </tr><tr>
+          <td>Magnet</td>
+          <td>TP's all items in the selected range to the selected entity</td>
+          <td>/function nbtultimate:utilities/useful/magnet{Range:*Range*}</td>
+        </tr><tr>
+          <td>Random Chance</td>
+          <td>Uses the Random Chance <a href="#Predicates">Predicate</a> to run a command with chance</td>
+          <td>/function nbtultimate:utilities/useful/random_chance{Chance:*Chance out of 100*,Command:"*Command to run*"}</td>
+        </tr><tr>
+          <td>Set color</td>
+          <td>Sets the color of a potion or a leather in a specific slot of the selected entity</td>
+          <td>/function nbtultimate:utilities/useful/set_color{Slot:"*Slot*",Color:*Color*}</td>
+        </tr><tr>
+          <td>Reset Attributes</td>
+          <td>Resets the attributes of the selected entity</td>
+          <td>/function nbtultimate:utilities/useful/set_color{Slot:"*Slot*",Color:*Color*}</td>
+        </tr><tr>
+          <td>Break item</td>
+          <td>Breaks an item from a specific slot from the selected entity</td>
+          <td>/function nbtultimate:utilities/useful/break_item{Slot:*Slot*}</td>
+        </tr><tr>
+          <td>Fake player</td>
+          <td>Sends a fake message of a player joining or leaving the game</td>
+          <td>/function nbtultimate:utilities/useful/player_msg/fake_player{Action:"joined"\"left",Player:"*Player*"}</td>
+        </tr><tr>
+          <td>Fake player Message</td>
+          <td>Sends a fake message of a player.</td>
+          <td>/function nbtultimate:utilities/useful/player_msg/fake_player_message{Message:"*Message*",Player:"*Player*"}</td>
+        </tr><tr>
+          <td>Block Kill potions</td>
+          <td>Blocks the potion glitch that people use to kill with creative players</td>
+          <td>/function nbtultimate:utilities/useful/block_kill_potions/*on/off*</td>
+        </tr><tr>
+          <td>Copy data</td>
+          <td>Allows you to copy values through text</td>
+          <td>/function nbtultimate:utilities/useful/copy_data/copy{DataSelector:"*Selector (the same system as the data command [entity @s Data || block ~ ~ ~ Data])*"}</td>
+        </tr><tr>
+          <td>id-s</td>
+          <td>Sends lists of different ids and different limit numbers</td>
+          <td>/function nbtultimate:utilities/useful/id-s</td>
+        </tr><tr>
+          <td>Items</td>
+          <td>Gives different useful items in different categories</td>
+          <td>/function nbtultimate:utilities/useful/items/*operator_items\unobtainable_items\unusable\name_tags\laggy_items\fzmm_items\*</td>
+        </tr></tbody></table>
     </details>
   </li>
     <li>
@@ -887,16 +946,30 @@
           <th>Command</th>
         </tr>
         <tr>
-          <td>Utility 3</td>
-          <td>Description of Utility 3.</td>
-          <td>Command for Utility 3</td>
+          <td>Entity shoot</td>
+          <td>Calculates the motion to move the entity to where they look. Useful for fireball shooting and is multiplayer friendly.</td>
+          <td>function nbtultimate:utilities/generators/entity_shoot{Speed:*Speed(from 0 to 0.99)*}</td>
         </tr>
-        <tr>
-          <td>Utility 4</td>
-          <td>Description of Utility 4.</td>
-          <td>Command for Utility 4</td>
-        </tr>
-      </tbody></table>
+        
+      <tr>
+          <td>Ghost block Generator</td>
+          <td>Gives a ghost block spawn egg that is usable on any server.</td>
+          <td>
+    <details>
+        <summary>[click to expand]</summary>
+        <p>function nbtultimate:utilities/generators/ghost_block{SpawnEggType:"*This is made so you can choose what will be the spawn egg. if you type 'blaze' or 'minecraft:blaze' it will get the entity's spawn egg as the ghost block*"}</p>
+    </details>
+</td>
+        </tr><tr>
+          <td>Ray casting</td>
+          <td>A full customizable ray casting system</td>
+          <td>
+    <details>
+        <summary>[click to expand]</summary>
+        <p>function nbtultimate:utilities/generators/ray_cast{MoveStep:*Distance Between each step*,RayRange:*Limit of steps*,RunCommand:{tick:{particle:{*command activation particle system*},Functions:*RunCommand system*},hitBlock:{},hitEntity:{}}}</p>
+    </details>
+</td>
+        </tr></tbody></table>
     </details>
   </li>
 </ul>
