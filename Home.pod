@@ -804,7 +804,7 @@
 <h3>Utilities</h3>
 <ul>
   <li>
-    <details>
+    <details open="">
       <summary>Command Activation</summary>
       <table>
         <tbody><tr>
@@ -813,16 +813,24 @@
           <th>Command</th>
         </tr>
         <tr>
-          <td>Utility 1</td>
-          <td>Description of Utility 1.</td>
-          <td>Command for Utility 1</td>
+          <td>Command</td>
+          <td>Runs command</td>
+          <td>function nbtultimate:utilities/command_activate/command {Command:"*Command*"}</td>
         </tr>
-        <tr>
-          <td>Utility 2</td>
-          <td>Description of Utility 2.</td>
-          <td>Command for Utility 2</td>
-        </tr>
-      </tbody></table>
+        
+      <tr>
+          <td>Command at selected entity</td>
+          <td>Runs command at the selected entity</td>
+          <td>function nbtultimate:utilities/command_activate/command_at_selected_entity {Command:"*Command*"}</td>
+        </tr><tr>
+          <td>function</td>
+          <td>Runs a function</td>
+          <td>function nbtultimate:utilities/command_activate/function {Function:"*function*"}</td>
+        </tr><tr>
+          <td>Give</td>
+          <td>Gives an item</td>
+          <td>function nbtultimate:utilities/command_activate/function {Give:"*give*"}</td>
+        </tr></tbody></table>
     </details>
   </li>
   <li>
