@@ -285,7 +285,7 @@
   
   <li>
     
-    <details open="">
+    <details>
       <summary>Random Chance Predicates</summary>
     <p>This predicate works by setting the score(nbtu.random_score) for an entity and using the predicate on the same entity to do a random chance of (*score*/*predicate*). Example: `Set the score of @s to 2. if predicate nbtultimate:random_chance/out_of_10 (and it will run a random chance of 2 out of 10)`</p>
       <table>
