@@ -475,7 +475,7 @@
 
 <h3>Tags</h3>
 <ul>
-    <p>Huge Thanks to <a href="https://github.com/HeDeAnTheonlyone">HeDeAnTheonlyone</a> for his Tags library. Some of the tags got from there!</p>
+    
   <li>
     <details>
       <summary>Entity Type Tags</summary>
@@ -799,7 +799,7 @@
         
       </tbody></table>
     </details>
-  </li></ul>
+  </li><p>Huge Thanks to <a href="https://github.com/HeDeAnTheonlyone">HeDeAnTheonlyone</a> for his Tags library. Some of the tags got from there!</p></ul>
 
 <h3>Utilities</h3>
 <ul>
