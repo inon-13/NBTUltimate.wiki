@@ -92,15 +92,15 @@
         </tr><tr>
           <td>tick (RunCommand sub component)</td>
           <td>Detects when a player holds the item</td>
-          <td>hand:("mainhand"\"offhand"\"any"| defaults to any)</td>
+          <td>N\A</td>
         </tr><tr>
           <td>tickOnItemEntity (RunCommand sub component)</td>
           <td>Runs a function on the item's item entity(snowball, dropped item, thrown potion, shot arrow. Etc.)</td>
-          <td>hand:("mainhand"\"offhand"\"any"| defaults to any), RunOnce:true\false(1b\0b),RunOnGround:true\false(1b\0b)</td>
+          <td>N\A</td>
         </tr><tr>
           <td>tickOnShotEntity (RunCommand sub component)</td>
           <td>Runs a function on the item's shot item entity for example if the item is a bow then on the arrow it shot (only allowed entities are arrows for now)</td>
-          <td>hand:("mainhand"\"offhand"\"any"| defaults to any), RunOnce:true\false(1b\0b),RunOnGround:true\false(1b\0b)</td>
+          <td>N\A</td>
         </tr></tbody></table>
     </details>
   </li><li>
