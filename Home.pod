@@ -1,5 +1,5 @@
 <h1>NBTUltimate Wiki</h1>
-<p>Welcome to the NBTUltimate datapack wiki!</p>
+<p>Welcome to the NBTUltimate datapack wiki! Thanks to Blue Apple for helping me in the pack!</p>
 
 <h2>Table of Contents</h2>
 <table>
