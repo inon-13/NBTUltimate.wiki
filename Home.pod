@@ -64,7 +64,7 @@
         </tr></tbody></table>
     </details>
   </li><li>
-    <details open="">
+    <details>
       <summary>Item NBT Tags</summary>
       <table>
         <tbody><tr>
