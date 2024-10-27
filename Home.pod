@@ -1,4 +1,5 @@
-<h1>NBTUltimate Wiki</h1>
+
+    <h1>NBTUltimate Wiki</h1>
 <p>Welcome to the NBTUltimate datapack wiki! Thanks to Blue Apple for helping me in the pack!</p>
 
 <h2>Table of Contents</h2>
@@ -92,15 +93,15 @@
         </tr><tr>
           <td>tick (RunCommand sub component)</td>
           <td>Detects when a player holds the item</td>
-          <td>N\A</td>
+          <td>hand:("mainhand"\"offhand"\"any" | defaults to any)</td>
         </tr><tr>
           <td>tickOnItemEntity (RunCommand sub component)</td>
           <td>Runs a function on the item's item entity(snowball, dropped item, thrown potion, shot arrow. Etc.)</td>
-          <td>N\A</td>
+          <td>RunOnce:true\false(1b\0b),RunOnGround:true\false(1b\0b)</td>
         </tr><tr>
           <td>tickOnShotEntity (RunCommand sub component)</td>
           <td>Runs a function on the item's shot item entity for example if the item is a bow then on the arrow it shot (only allowed entities are arrows for now)</td>
-          <td>N\A</td>
+          <td>RunOnce:true\false(1b\0b),RunOnGround:true\false(1b\0b)</td>
         </tr></tbody></table>
     </details>
   </li><li>
