@@ -967,7 +967,7 @@
           <td>
     <details>
         <summary>[click to expand]</summary>
-        <p>function nbtultimate:utilities/generators/ray_cast{MoveStep:*Distance Between each step*,RayRange:*Limit of steps*,RunCommand:{tick:{particle:{*command activation particle system*},Functions:*RunCommand system*},hitBlock:{},hitEntity:{}}}</p>
+        <p>function nbtultimate:utilities/generators/ray_cast/main{MoveStep:*Distance Between each step*,RayRange:*Limit of steps*,RunCommand:{tick:{particle:{*command activation particle system*},Functions:*RunCommand system*},hitBlock:{},hitEntity:{}}}</p>
     </details>
 </td>
         </tr></tbody></table>
