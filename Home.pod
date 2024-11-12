@@ -976,4 +976,4 @@
 </ul>
 
 <h2 id="license">License</h2>
-<p>This project is licensed under the MIT License. More details at <a href="LICENSE">LICENSE file</a></p>
+<p>This project is licensed under the MIT License. More details at <a href="https://github.com/inon-13/NBTUltimate/blob/main/LICENSE">LICENSE file</a></p>
