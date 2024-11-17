@@ -411,6 +411,10 @@
           <td>Furnace Smelt</td>
           <td>Smelts the item as he would be smelt in a furnace</td>
         </tr>
+         <tr>
+          <td>Ominous banner</td>
+          <td>Makes a banner be ominous(the pillager's banner)</td>
+        </tr>
       <tr>
           <td>Dummy</td>
           <td>Sets the item to be a dummy item without any components or texture. Useful for custom items</td>
