@@ -2,7 +2,7 @@
     <h1>NBTUltimate Wiki</h1>
 <p>Welcome to the NBTUltimate datapack wiki! Thanks to Blue Apple for helping me in the pack!</p>
 
-<a href="https://discord.gg/aa8uUbNmb3" target="_blank">Discord</a>
+<a href="https://discord.gg/aa8uUbNmb3" target="blank_">Discord</a>
 
 <h2>Table of Contents</h2>
 <table>
