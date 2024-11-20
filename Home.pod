@@ -87,7 +87,7 @@
         </tr><tr>
           <td>riding (RunCommand sub component)</td>
           <td>Detects when a player starts to ride an entity</td>
-          <td>ConsumeOnUse: true\false(0b\1b),ConsumeOnCreative: true\false(0b\1b),hand:("mainhand"\"offhand"\"any"| defaults to any),dismount:true/false(0b/1b), entity:"*entity_type*"(checks if rides a specific entity)</td>
+          <td>ConsumeOnUse: true\false(0b\1b),ConsumeOnCreative: true\false(0b\1b),hand:("mainhand"\"offhand"\"any"| defaults to any),dismount:true/false(0b/1b)</td>
         </tr><tr>
           <td>UsedBlock (RunCommand sub component)</td>
           <td>Detects when a player uses a block (pushes a button, opens a chest or a door. Etc.)</td>
